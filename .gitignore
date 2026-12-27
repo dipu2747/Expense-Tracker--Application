@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Packaging
+*.egg-info/
+build/
+dist/
+
+# Editors
+.vscode/
+.idea/
+
+# OS junk (in case any teammate is on Mac/Linux)
+.DS_Store
+Thumbs.db
+
+# Testing (if you use pytest per §11, otherwise harmless to leave in)
+.pytest_cache/
+.coverage
+test_services*.py
+
+# Logs
+*.log
